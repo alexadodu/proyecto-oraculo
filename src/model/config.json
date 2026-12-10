@@ -1,0 +1,10 @@
+{
+  "W": 1.5,
+  "UMBRAL": 0.4,
+  "epochs_mlp": 40,
+  "C_tfidf": 4,
+  "modelo_embeddings": "all-MiniLM-L6-v2",
+  "n_etiquetas": 234,
+  "sklearn": "1.9.1",
+  "torch": "2.15.0+cpu"
+}
