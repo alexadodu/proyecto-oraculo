@@ -1,3 +1,5 @@
+Datos obtenidos de: [enlace](https://cseweb.ucsd.edu/~jmcauley/datasets/goodreads.html)
+
 
 # 1. Αnálisis Εхрloratorіо de Dаtoѕ (EDA)
 
