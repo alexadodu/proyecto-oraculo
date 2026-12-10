@@ -1,8 +1,4 @@
 
-<div align="center">
-
----
-
 ## 📖 Índice
 
 1. [¿Qué es Oráculo?](#-qué-es-oráculo)
